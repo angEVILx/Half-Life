@@ -1,0 +1,5 @@
+4
+weapon			320 weapon_grapple	0	0	170	45
+weapon_s		320 weapon_grapple	0	45	170	45
+weapon			640 weapon_grapple	0	0	170	45
+weapon_s		640 weapon_grapple	0	45	170	45
